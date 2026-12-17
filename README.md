@@ -94,3 +94,12 @@ https://www.pinterest.com/pin/1134273856195450204/
 - 没有白框、多出来的字、乱码、水印、人物。
 
 字或标志实在画不准时：改出一张**不带字、不带标志**的底图，其余要求不变，并告诉用户字要后期排。
+
+---
+
+## 生成结果
+
+- 标准尺寸海报（`1536×1024` PNG）：[`output/keyly-christmas-poster-1536x1024.png`](output/keyly-christmas-poster-1536x1024.png)
+- 原始直出文件（`3:2` JPG）：[`output/keyly-christmas-poster-raw.jpg`](output/keyly-christmas-poster-raw.jpg)
+
+![Keyly 圣诞季海报](output/keyly-christmas-poster-1536x1024.png)
